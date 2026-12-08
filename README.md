@@ -16,4 +16,4 @@ Built and queried a relational database in **PostgreSQL 18 (pgAdmin 4)** coverin
 * **Shipping Cost Misalignment:** **228 Critical-priority orders** were dispatched via slow **Delivery Truck** while costly **Express Air** was overused on non-critical orders—highlighting clear freight savings from priority-based shipping rules.
 
 ## Query & Output Preview
-![SQL Query Output](sql-audit.png)
+![SQL Query Output](IMG-20260731-WA0005 (1).jpg).
