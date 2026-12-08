@@ -1,4 +1,3 @@
-
 -- KULTRA MEGASTORE (KMS) SALES & LOGISTICS AUDIT (POSTGRESQL)
 -- Dataset: 8,399 retail orders + order_status return records
 
